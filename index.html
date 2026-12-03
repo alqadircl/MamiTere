@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Para mamita Tere 💗</title>
+  <meta name="description" content="Una sorpresita con mucho cariño de Genesis y Ruffo.">
+  <meta name="theme-color" content="#fbe4ea">
+  <link rel="icon" href="assets/ruffo/corazon.png">
+
+  <!-- Tipografías redondeadas y una manuscrita para la firma -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Decoración suave de fondo (no interactiva) -->
+  <div class="fondo" aria-hidden="true">
+    <span class="deco flor f1"></span>
+    <span class="deco flor f2"></span>
+    <span class="deco flor f3"></span>
+    <span class="deco corazon c1"></span>
+    <span class="deco corazon c2"></span>
+    <span class="deco corazon c3"></span>
+    <span class="deco estrella e1"></span>
+    <span class="deco estrella e2"></span>
+    <span class="deco estrella e3"></span>
+  </div>
+
+  <main class="historia">
+
+    <!-- PANTALLA 1: BIENVENIDA -->
+    <section class="pantalla activa" id="p1" aria-labelledby="t1">
+      <div class="contenido">
+        <div class="ramo" aria-hidden="true">
+          <span class="flor grande"></span>
+          <span class="corazon grande"></span>
+          <span class="flor grande"></span>
+        </div>
+        <h1 id="t1" class="titulo">¡Hola, mamita Tere!</h1>
+        <p class="subtitulo">Tenemos una sorpresita para usted</p>
+        <button class="boton" type="button" data-siguiente="p2">INICIAR</button>
+      </div>
+    </section>
+
+    <!-- PANTALLA 2: APARICIÓN DE RUFFO -->
+    <section class="pantalla" id="p2" aria-labelledby="t2">
+      <div class="contenido">
+        <div class="escena">
+          <div class="personaje ruffo llegada">
+            <!-- Llega sentado y luego levanta su patita para saludar -->
+            <img class="pose pose-a" src="assets/ruffo/sentado.png" alt="" draggable="false">
+            <img class="pose pose-b" src="assets/ruffo/saludo.png" alt="Ruffo levantando su patita para saludar" draggable="false">
+          </div>
+        </div>
+        <h2 id="t2" class="titulo">¡Holaaaa, mamita Tere!</h2>
+        <p class="subtitulo destacado">Soy Ruffo</p>
+        <button class="boton" type="button" data-siguiente="p3">SIGUIENTE</button>
+      </div>
+    </section>
+
+    <!-- PANTALLA 3: MENSAJE DE GENESIS -->
+    <section class="pantalla" id="p3" aria-labelledby="t3">
+      <div class="contenido">
+        <div class="escena">
+          <div class="personaje genesis aparecer">
+            <img src="assets/genesis/corazon.png" alt="Genesis sosteniendo un corazón" draggable="false">
+          </div>
+        </div>
+        <p id="t3" class="mensaje">“Gracias por recibirme siempre con tanto amor”</p>
+        <button class="boton" type="button" data-siguiente="p4">SIGUIENTE</button>
+      </div>
+    </section>
+
+    <!-- PANTALLA 4: SEGUNDO MENSAJE DE RUFFO -->
+    <section class="pantalla" id="p4" aria-labelledby="t4">
+      <div class="contenido">
+        <div class="escena">
+          <div class="personaje ruffo feliz">
+            <!-- Aparece sentado y luego saca la lengüita y mueve la colita -->
+            <img class="pose pose-a" src="assets/ruffo/sentado.png" alt="" draggable="false">
+            <img class="pose pose-b" src="assets/ruffo/feliz-lengua.png" alt="Ruffo feliz sacando la lengüita y moviendo la colita" draggable="false">
+          </div>
+        </div>
+        <p id="t4" class="mensaje">“¡Guau, guau! ¡Me encanta cuando me hace cariñitos!”</p>
+        <button class="boton" type="button" data-siguiente="p5">SIGUIENTE</button>
+      </div>
+    </section>
+
+    <!-- PANTALLA 5: SEGUNDO MENSAJE DE GENESIS -->
+    <section class="pantalla" id="p5" aria-labelledby="t5">
+      <div class="contenido">
+        <div class="escena">
+          <div class="personaje genesis aparecer">
+            <img src="assets/genesis/manos-corazon.png" alt="Genesis haciendo un corazón con las manos" draggable="false">
+          </div>
+        </div>
+        <p id="t5" class="mensaje">“Gracias por hacerme sentir siempre parte de su familia”</p>
+        <button class="boton" type="button" data-siguiente="p6">SIGUIENTE</button>
+      </div>
+    </section>
+
+    <!-- PANTALLA 6: DESPEDIDA FINAL -->
+    <section class="pantalla final" id="p6" aria-labelledby="t6">
+      <div class="corazones-flotantes" aria-hidden="true"></div>
+      <div class="contenido">
+        <div class="escena juntos">
+          <div class="personaje genesis desde-izq">
+            <img src="assets/genesis/beso.png" alt="Genesis mandando un besito" draggable="false">
+          </div>
+          <div class="personaje ruffo desde-der">
+            <img src="assets/ruffo/corazon.png" alt="Ruffo abrazando un corazón" draggable="false">
+          </div>
+        </div>
+        <h2 id="t6" class="titulo">¡La queremos mucho, mamita Tere!</h2>
+        <p class="subtitulo">Nunca olvide lo mucho que la queremos</p>
+        <p class="firma">Con todo nuestro amor,<br>Genesis y Ruffo</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
