@@ -29,6 +29,10 @@
 
     cambiando = true;
 
+    if (actual && actual.classList.contains("final")) {
+      detenerCorazones(actual.querySelector(".corazones-flotantes"));
+    }
+
     if (actual) {
       actual.classList.add("saliendo");
       actual.classList.remove("activa");
@@ -99,6 +103,12 @@
       if (document.hidden) return;
       if (contenedor.childElementCount < 16) crearCorazon(contenedor);
     }, 1300);
+  }
+
+  function detenerCorazones(contenedor) {
+    if (intervaloCorazones) clearInterval(intervaloCorazones);
+    intervaloCorazones = null;
+    if (contenedor) setTimeout(function () { contenedor.innerHTML = ""; }, DURACION_SALIDA);
   }
 
   /* Conecta los botones */
