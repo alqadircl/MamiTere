@@ -332,6 +332,7 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; }
 #p2.activa .boton  { animation-delay: 2.1s, 3.4s; }
 #p4.activa .mensaje { animation-delay: 1.1s; }
 #p4.activa .boton  { animation-delay: 1.8s, 3s; }
+#p6.activa .boton  { animation-delay: 2.6s, 3.8s; }
 #p6.activa .titulo { animation-delay: 1.3s; }
 #p6.activa .subtitulo { animation-delay: 1.6s; }
 
